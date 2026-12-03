@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@import "../styles/theme.css";
+
+/* Applies once the closest <RevealSection> has scrolled into view. */
+@custom-variant inview (&:where([data-inview="true"], [data-inview="true"] *));
+
+@theme inline {
+  --color-primary: var(--theme-primary);
+  --color-primary-dark: var(--theme-primary-dark);
+  --color-primary-foreground: var(--theme-primary-foreground);
+  --color-background: var(--theme-background);
+  --color-surface: var(--theme-surface);
+  --color-foreground: var(--theme-foreground);
+
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), sans-serif;
+
+  --radius-md: calc(var(--theme-radius) - 2px);
+  --radius-lg: var(--theme-radius);
+  --radius-xl: calc(var(--theme-radius) + 4px);
+}
+
+@theme {
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --animate-rotate-gradient: rotate-gradient 8s linear infinite, breathe-tile 4s ease-in-out infinite;
+  --animate-fade-in: fade-in 500ms var(--ease-smooth) both;
+
+  @keyframes rotate-gradient {
+    from {
+      rotate: 0deg;
+    }
+    to {
+      rotate: 360deg;
+    }
+  }
+
+  @keyframes breathe-tile {
+    0%,
+    100% {
+      scale: 0.9;
+    }
+    50% {
+      scale: 1.08;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      translate: var(--reveal-x, 0) var(--reveal-y, 0);
+    }
+  }
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(135deg, var(--theme-primary) 0%, var(--theme-primary-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Entrance on scroll: hidden + offset until the parent <RevealSection> is in view. */
+@utility reveal {
+  transition-property: opacity, translate;
+  transition-timing-function: var(--ease-smooth);
+  transition-duration: var(--reveal-duration, 700ms);
+  transition-delay: var(--reveal-delay, 0ms);
+
+  &:not(:where([data-inview="true"], [data-inview="true"] *)) {
+    opacity: 0;
+    translate: var(--reveal-x, 0) var(--reveal-y, 0);
+  }
+}
+
+/* Entrance on first paint (no JavaScript required). */
+@utility reveal-on-load {
+  animation: enter var(--reveal-duration, 700ms) var(--ease-smooth) var(--reveal-delay, 0ms) both;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--theme-scrollbar-thumb);
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0ms !important;
+    }
+  }
+}

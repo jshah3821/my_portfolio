@@ -1,0 +1,26 @@
+/*
+ * Site theme — change these values to re-skin the entire website.
+ * They are exposed to Tailwind in globals.css as `primary`, `primary-dark`,
+ * `primary-foreground`, `background`, `surface` and `foreground`
+ * (e.g. `bg-primary`, `text-foreground/60`, `border-primary/30`).
+ */
+:root {
+  /* Accent color used for highlights, buttons, glows and gradients */
+  --theme-primary: #ff7a1a;
+  /* Second stop of the accent gradient and hover state of primary buttons */
+  --theme-primary-dark: #cc5200;
+  /* Text color placed on top of the primary color */
+  --theme-primary-foreground: #000000;
+
+  /* Page background */
+  --theme-background: #0a0a0a;
+  /* Cards, panels and other raised surfaces */
+  --theme-surface: #141414;
+  /* Main text color (muted text uses opacity variants of it) */
+  --theme-foreground: #ffffff;
+
+  --theme-scrollbar-thumb: #3d3d3d;
+
+  /* Base corner radius (rounded-md / rounded-lg / rounded-xl derive from it) */
+  --theme-radius: 0.625rem;
+}

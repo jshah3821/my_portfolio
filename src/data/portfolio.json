@@ -1,0 +1,317 @@
+{
+  "site": {
+    "title": "Jay Shah Portfolio",
+    "description": "Senior Frontend Developer crafting scalable, high-performance web applications with React, Next.js, and modern frontend architecture.",
+    "url": "https://ashishkrportfolioo.netlify.app",
+    "locale": "en"
+  },
+  "navigation": {
+    "brand": "Jay Shah",
+    "brandHref": "#hero",
+    "links": [
+      { "label": "Home", "href": "#hero" },
+      { "label": "About", "href": "#about" },
+      { "label": "Projects", "href": "#projects" },
+      { "label": "Skills", "href": "#skills" },
+      { "label": "Experience", "href": "#experience" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "cta": { "label": "Hire Me", "href": "#contact" },
+    "menuToggleLabel": "Toggle menu"
+  },
+  "hero": {
+    "id": "hero",
+    "badge": "Available for Work",
+    "title": {
+      "text": "Senior React",
+      "highlight": "Developer"
+    },
+    "subtitle": "Crafting Digital Experiences with Precision & Creativity",
+    "description": "I build scalable, high-performance web applications that delight users and drive business results. With expertise in React, Next.js, and modern frontend architecture.",
+    "primaryCta": { "label": "View My Work", "href": "#projects" },
+    "secondaryCta": { "label": "Contact Me", "href": "#contact" },
+    "socials": [
+      { "label": "GitHub", "icon": "github", "href": "https://github.com" },
+      {
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "href": "https://www.linkedin.com/in/jay-shah-a64893230"
+      },
+      {
+        "label": "Email",
+        "icon": "mail",
+        "href": "mailto:jayshah.dev1@gmail.com"
+      }
+    ],
+    "portrait": {
+      "src": "/images/hero-portrait.png",
+      "alt": "Jay Shah"
+    },
+    "floatingStats": [
+      {
+        "value": "4.5+",
+        "label": "Years Experience",
+        "position": "bottom-left"
+      },
+      { "value": "20+", "label": "Projects", "position": "top-right" }
+    ],
+    "scrollHint": "Scroll to explore"
+  },
+  "about": {
+    "id": "about",
+    "eyebrow": "About Me",
+    "heading": {
+      "text": "Building the Web,",
+      "highlight": "One Pixel at a Time"
+    },
+    "paragraphs": [
+      "I'm a Senior React Developer with 4.5+ years of experience crafting scalable, high-performance web applications. My journey has taken me from building e-learning platforms to optimizing high-traffic e-commerce sites serving millions of users.",
+      "I specialize in React, Next.js, GraphQL, and performance optimization, with a keen eye for accessibility and user experience. I'm a quick learner and always looking for new challenges and opportunities to grow."
+    ],
+    "techStackTitle": "Tech Stack",
+    "techStack": [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "GraphQL",
+      "Node.js",
+      "AWS",
+      "Redux",
+      "JavaScript",
+      "HTML5/CSS3",
+      "SCSS",
+      "Docker",
+      "Git"
+    ],
+    "stats": [
+      { "value": "4.5+", "label": "Years Experience", "icon": "zap" },
+      { "value": "20+", "label": "Projects Completed", "icon": "code" },
+      { "value": "5+", "label": "Technologies Mastered", "icon": "palette" },
+      { "value": "3+", "label": "Companies Worked", "icon": "globe" }
+    ]
+  },
+  "projects": {
+    "id": "projects",
+    "eyebrow": "Featured Work",
+    "heading": {
+      "text": "Projects That Define",
+      "highlight": "My Craft"
+    },
+    "viewProjectLabel": "View project",
+    "viewCodeLabel": "View code",
+    "items": [
+      {
+        "title": "EVYRA – E-commerce & Marketplace Platform",
+        "category": "Enterprise E-Commerce",
+        "description": "EVYRA is a comprehensive e-commerce and marketplace platform that enables buyers and sellers to connect, explore products, and manage online transactions seamlessly. It provides features for product management, order processing, shipment management, and streamlined marketplace operations.",
+        "image": "/images/project-btee.jpg",
+        "tags": ["React", "Next.js", "GraphQL", "SCSS"],
+        "link": "https://evyra-customer.dev2.brainvire.net/"
+      },
+      {
+        "title": "Edulac",
+        "category": "Ed-Tech Platform",
+        "description": "Full-stack educational platform built from scratch with monorepo architecture and Docker containerization.",
+        "image": "/images/project-elearning.jpg",
+        "tags": ["React", "Node.js", "Express", "Docker"],
+        "link": "http://portal.dev.edulac.com/"
+      },
+      {
+        "title": "E-Fraud Detection System",
+        "category": "Banking Security",
+        "description": "Secure fraud detection application with ML integration for bank and credit card statement analysis.",
+        "image": "/images/project-fraud.jpg",
+        "tags": ["Node.js", "AWS", "InferIQ API"]
+      },
+      {
+        "title": "Latitude Technolabs Website",
+        "category": "Corporate Website",
+        "description": "SEO-optimized company website with Strapi CMS integration and server-side rendering.",
+        "image": "/images/project-latitude.jpg",
+        "tags": ["Next.js", "Strapi", "PostgreSQL"],
+        "link": "https://latitudetechnolabs.com"
+      }
+    ]
+  },
+  "skills": {
+    "id": "skills",
+    "eyebrow": "Expertise",
+    "heading": {
+      "text": "Technologies I",
+      "highlight": "Master"
+    },
+    "description": "From frontend frameworks to cloud infrastructure",
+    "categories": ["Frontend", "State", "Backend", "Tools", "Testing"],
+    "items": [
+      { "name": "React.js", "level": 95, "category": "Frontend" },
+      { "name": "Next.js", "level": 90, "category": "Frontend" },
+      { "name": "TypeScript", "level": 88, "category": "Frontend" },
+      { "name": "JavaScript", "level": 92, "category": "Frontend" },
+      { "name": "HTML5/CSS3", "level": 95, "category": "Frontend" },
+      { "name": "SCSS", "level": 90, "category": "Frontend" },
+      { "name": "Redux", "level": 85, "category": "State" },
+      { "name": "GraphQL", "level": 80, "category": "State" },
+      { "name": "Redux Toolkit", "level": 82, "category": "State" },
+      { "name": "Node.js", "level": 75, "category": "Backend" },
+      { "name": "Express.js", "level": 78, "category": "Backend" },
+      { "name": "MongoDB", "level": 70, "category": "Backend" },
+      { "name": "PostgreSQL", "level": 72, "category": "Backend" },
+      { "name": "Git/GitHub", "level": 88, "category": "Tools" },
+      { "name": "Docker", "level": 65, "category": "Tools" },
+      { "name": "Jest", "level": 80, "category": "Testing" },
+      { "name": "Cypress", "level": 75, "category": "Testing" },
+      { "name": "Pact", "level": 70, "category": "Testing" },
+      { "name": "WCAG/A11y", "level": 85, "category": "Testing" }
+    ]
+  },
+  "experience": {
+    "id": "experience",
+    "eyebrow": "Experience",
+    "heading": {
+      "text": "My Professional",
+      "highlight": "Journey"
+    },
+    "typeLabels": {
+      "work": "Work Experience",
+      "education": "Education"
+    },
+    "items": [
+      {
+        "type": "work",
+        "title": "Senior ReactJS Developer",
+        "organization": "Brainvire Infotech Pvt. Ltd.",
+        "period": "Nov 2023 – Present",
+        "location": "India",
+        "description": "Leading frontend development for high-traffic UK e-commerce platform (BT/EE). Implemented GraphQL APIs, Pact testing, and performance optimizations. Improved accessibility compliance and application security.",
+        "technologies": [
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "GraphQL",
+          "Jest",
+          "Cypress",
+          "Pact"
+        ]
+      },
+      {
+        "type": "work",
+        "title": "Frontend Developer",
+        "organization": "Latitude Technolabs Pvt. Ltd.",
+        "period": "Dec 2022 – Nov 2023",
+        "location": "India",
+        "description": "Built responsive web applications for diverse clients. Developed reusable components, optimized UI performance, and delivered maintainable code solutions.",
+        "technologies": ["React", "JavaScript", "Redux", "HTML", "CSS"]
+      },
+      {
+        "type": "work",
+        "title": "Frontend Developer",
+        "organization": "Webosphere Technolabs",
+        "period": "May 2021 – Dec 2022",
+        "location": "India",
+        "description": "Developed interactive web pages using JavaScript, HTML5, and CSS3.Worked with senior developers to understand requirements and deliver assigned features.",
+        "technologies": ["React", "JavaScript", "Redux", "HTML", "CSS"]
+      },
+      {
+        "type": "education",
+        "title": "Bachelor of Engineering in Electrical Engineering",
+        "organization": "Gujarat Technological University",
+        "period": "2016",
+        "description": "Completed BE with CGPA of 8.1.",
+        "technologies": []
+      }
+    ]
+  },
+  "contact": {
+    "id": "contact",
+    "eyebrow": "Get In Touch",
+    "heading": {
+      "text": "Let's Build Something",
+      "highlight": "Amazing"
+    },
+    "description": "Have a project in mind? Let's discuss how we can work together.",
+    "details": [
+      {
+        "label": "Email",
+        "value": "jayshah.dev1@gmail.com",
+        "href": "mailto:jayshah.dev1@gmail.com",
+        "icon": "mail"
+      },
+      {
+        "label": "Phone",
+        "value": "+91 9016854928",
+        "href": "tel:+919016854928",
+        "icon": "phone"
+      },
+      {
+        "label": "Location",
+        "value": "India",
+        "href": "#",
+        "icon": "map-pin"
+      }
+    ],
+    "socialsTitle": "Follow Me",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "icon": "linkedin",
+        "href": "https://www.linkedin.com/in/jay-shah-a64893230"
+      },
+      { "label": "GitHub", "icon": "github", "href": "https://github.com" },
+      { "label": "Twitter", "icon": "twitter", "href": "https://twitter.com" }
+    ],
+    "availability": "Available for new projects",
+    "form": {
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "placeholder": "Your name",
+          "required": true,
+          "width": "half"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "placeholder": "your@email.com",
+          "required": true,
+          "width": "half"
+        },
+        {
+          "name": "subject",
+          "label": "Subject",
+          "type": "text",
+          "placeholder": "What's this about?",
+          "required": false,
+          "width": "full"
+        },
+        {
+          "name": "message",
+          "label": "Message",
+          "type": "textarea",
+          "placeholder": "Tell me about your project...",
+          "required": true,
+          "width": "full",
+          "rows": 5
+        }
+      ],
+      "submitLabel": "Send Message",
+      "submittingLabel": "Sending...",
+      "success": {
+        "title": "Message Sent!",
+        "message": "Thank you for reaching out. I'll get back to you soon."
+      },
+      "errorMessage": "Something went wrong. Please try again or reach out by email."
+    }
+  },
+  "footer": {
+    "name": "Jay Shah",
+    "role": "Senior React Developer",
+    "copyright": "Jay Shah. All rights reserved.",
+    "craftedWith": {
+      "before": "Crafted with",
+      "after": "& precision"
+    }
+  }
+}
